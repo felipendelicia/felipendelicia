@@ -16,6 +16,7 @@ demo: "https://la-teca-de-los-pibes.vercel.app"
 destacado: true
 orden: 7
 fecha: 2026-07-09
+cover: ../../../assets/proyectos/la-teca/home.png
 ---
 
 **La teca de los pibes** is a Splitwise-style expense splitter for friend groups. You log in with Google, create **groups** (each with its own currency), invite people by link, and inside each group you organize **meetups**, log **expenses**, and the app works out **who owes whom** and lets you **record payments** to settle up.

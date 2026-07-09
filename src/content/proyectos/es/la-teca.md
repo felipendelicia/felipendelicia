@@ -16,6 +16,7 @@ demo: "https://la-teca-de-los-pibes.vercel.app"
 destacado: true
 orden: 7
 fecha: 2026-07-09
+cover: ../../../assets/proyectos/la-teca/home.png
 ---
 
 **La teca de los pibes** es un divisor de gastos de juntadas —estilo Splitwise— para grupos de amigos. Te logueás con Google, armás **grupos** (con su propia moneda), invitás gente por link, y dentro de cada grupo organizás **juntadas**, cargás **gastos** y la app calcula **quién le debe a quién** y te deja **registrar pagos** para saldar.
