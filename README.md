@@ -4,11 +4,3 @@ Estudio Ingeniería Informática y me dedico al **desarrollo de software** y la 
 
 🌐 **Portafolio:** https://felipendelicia.github.io/felipendelicia/
 📫 **Contacto:** delicia4581@gmail.com
-
----
-
-### 📊 Stats
-
-<p>
-  <img alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipendelicia&layout=compact&theme=dark&hide_border=true" />
-</p>
